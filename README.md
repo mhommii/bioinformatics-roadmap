@@ -33,8 +33,8 @@ FASTQ → QC → alignment → BAM → variant calling → VCF → annotation �
 
 | Project | What it covers | Status |
 |---|---|---|
-| [**crispr-guide-design**](https://github.com/mhommii/crispr-guide-design) | TP53: fetch gene, find SpCas9 sites, filter sgRNAs, off-target search across 10.5M sites on chr17 | working, documented |
-| [**cancer-crispr-targets**](https://github.com/mhommii/cancer-crispr-targets) | TCGA-LUAD → correct for gene length → positional clustering → allele-specific guides for the KRAS G12 hotspot | working, documented |
+| **crispr-guide-design** *(private)* | TP53: fetch gene, find SpCas9 sites, filter sgRNAs, off-target search across 10.5M sites on chr17 | working, documented |
+| **cancer-crispr-targets** *(private)* | TCGA-LUAD → correct for gene length → positional clustering → allele-specific guides for the KRAS G12 hotspot | working, documented |
 | [**variant-calling-pipeline**](https://github.com/mhommii/variant-calling-pipeline) | Nextflow: FASTQ → QC → alignment → VCF, with a generated known-answer test set | working, documented — 25/25 planted variants found, 0 false calls on simulated data |
 
 Each project keeps its limitations section honest about what was and was not
